@@ -11,7 +11,7 @@ This guide shows the initial steps to get started with Algoloop.
 6. Switch to the Fundamentals tab within the Makets tab.
 7. Select "R12" in the dropdown list to view fundamental data.<br><br>
 ![](https://github.com/Capnode/Algoloop/blob/master/Algoloop/Doc/Fundamentals.png)
-8. Switch to Strategies tab.
+8. Switch to the Strategies tab.
 9. Expand "QuantConnect (77)" in the Strategies tab and select the first strategy in the list.<br><br>
 ![](https://github.com/Capnode/Algoloop/blob/master/Algoloop/Doc/Strategies.png)
 10. Press the "Play" button to start strategy backtest.
