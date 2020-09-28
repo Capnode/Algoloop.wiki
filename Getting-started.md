@@ -1,4 +1,4 @@
-This guide shows the initial steps to get started with Algoloop.
+This guide shows the initial steps to get started with Algoloop and covers installation, download data and run a strategy backtest.
 
 1. Install Algoloop from [Microsoft Store](https://www.microsoft.com/store/apps/9PGZD6RCG6LC) and start it up.<br><br>
 ![](https://github.com/Capnode/Algoloop/blob/master/Algoloop/Doc/Initial.png)
