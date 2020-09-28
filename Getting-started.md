@@ -2,7 +2,7 @@ This guide shows the initial steps to get started with Algoloop.
 
 1. Install Algoloop from [Microsoft Store](https://www.microsoft.com/store/apps/9PGZD6RCG6LC) and start it up.<br><br>
 ![](https://github.com/Capnode/Algoloop/blob/master/Algoloop/Doc/Initial.png)
-2. On the Markets tab, tick checkbox QuantConnect to download QuantConnect default data. This takes a a minute.
+2. On the Markets tab, tick checkbox "QuantConnect (1)" to download QuantConnect default data. This takes a a minute.
 3. Select "QuantConnect (1)" in the Markets tab to view all downloaded instruments.<br><br>
 ![](https://github.com/Capnode/Algoloop/blob/master/Algoloop/Doc/Markets.png)
 4. Expand "Stock (2)" in the Markets tab.
