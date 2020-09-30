@@ -1,1 +1,1 @@
-Welcome to the Algoloop wiki!
+- [Documentation](https://github.com/Capnode/Algoloop/wiki/Documentation)
