@@ -1,0 +1,1 @@
+[Getting started](https://github.com/Capnode/Algoloop/wiki/GettingStarted)
