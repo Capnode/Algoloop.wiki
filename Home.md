@@ -1,3 +1,2 @@
 - [Documentation](https://github.com/Capnode/Algoloop/wiki/Documentation)
-- [Disclaimer](https://github.com/Capnode/Algoloop/wiki/Disclaimer)
-- [Privacy policy](https://github.com/Capnode/Algoloop/wiki/Privacy-policy)
+
