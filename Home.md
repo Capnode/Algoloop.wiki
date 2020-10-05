@@ -1,2 +1,2 @@
-- [Documentation](https://github.com/Capnode/Algoloop/wiki/Documentation)
+- [User documentation](https://github.com/Capnode/Algoloop/wiki/Documentation)
 
