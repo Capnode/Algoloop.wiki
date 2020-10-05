@@ -16,6 +16,6 @@ This guide shows how to download market data from Dukascopy.
 8. On the Symbols tab (within the Makets tab), select line "EURUSD" and press button "Add to new symbol list".
 9. On the Markets tab, expand all sublevels of "Dukascopy"<br><br>
 ![](https://github.com/Capnode/Algoloop/blob/master/Algoloop/Doc/Markets-add-list.png)
-9. On the Markets tab, select the list named "EURUSD".
+9. On the Markets tab, in the list named "New list", select "EURUSD".
 10. Switch to the Chart tab (within the Markets tab) and select "Hour" in the dropdown list to find a chart of the downloaded period.<br><br>
 ![](https://github.com/Capnode/Algoloop/blob/master/Algoloop/Doc/Markets-chart.png)
