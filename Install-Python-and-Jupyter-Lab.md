@@ -1,4 +1,4 @@
-To run strategies in Python and do research with Jupyter, a compatible Python package must be installed:
+To run strategies in Python and do research with Jupyter, a compatible Python package must be installed. The package and instructions below is verified to work.
 
 Install [Anaconda](https://repo.anaconda.com/archive/Anaconda3-2021.05-Windows-x86_64.exe) with Python 3.8.8
 
