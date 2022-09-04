@@ -16,5 +16,4 @@ Install Jupyter support for C# kernel:
 ```sh
 dotnet tool install -g Microsoft.dotnet-interactive
 dotnet interactive jupyter install
-jupyter kernelspec list
 ```
