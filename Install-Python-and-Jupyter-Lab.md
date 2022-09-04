@@ -4,7 +4,7 @@ Install [Anaconda](https://repo.anaconda.com/archive/Anaconda3-2021.05-Windows-x
 
 Install [Anaconda](https://repo.anaconda.com/archive/Anaconda3-2022.05-Windows-x86_64.exe) with Python 3.9
 
-- Select an installation folder (e.g. C:\ProgramData)
+- Select an installation folder (e.g. C:\ProgramData\anaconda3)
 - Make sure to do it for Just Me
 - Check the checkbox with the PATH environment vaiable
 
