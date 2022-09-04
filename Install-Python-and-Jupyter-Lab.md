@@ -16,7 +16,6 @@ pip install clr-loader
 
 Install Jupyter support for C# kernel:
 ```sh
-pip install jupyterlab
 dotnet tool install -g Microsoft.dotnet-interactive
 dotnet interactive jupyter install
 jupyter kernelspec list
