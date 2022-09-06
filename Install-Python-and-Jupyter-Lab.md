@@ -12,9 +12,13 @@ pip install quantconnect
 pip install clr-loader
 ```
 
-Install Jupyter support for C# kernel:
+Install .NET SDK:
 ```sh
 winget install Microsoft.DotNet.SDK.6
+```
+
+Install Jupyter support for C# kernel in an new window:
+```sh
 dotnet tool install -g Microsoft.dotnet-interactive
 dotnet interactive jupyter install
 ```
