@@ -6,19 +6,15 @@ Install [Anaconda](https://repo.anaconda.com/archive/Anaconda3-2022.05-Windows-x
 - Select an installation folder (e.g. C:\ProgramData\anaconda3)
 - Check "Add Anaconda3 to my PATH environment variable"
 
-Install following Python modules:
+Install following Python modules in a command window:
 ```sh
 pip install quantconnect
-pip install clr-loader
+pip install clr-loader==0.1.6
 ```
 
-Install .NET SDK:
+Install Jupyter support for C# kernel:
 ```sh
 winget install Microsoft.DotNet.SDK.6
-```
-
-Install Jupyter support for C# kernel in an new window:
-```sh
 dotnet tool install -g Microsoft.dotnet-interactive
 dotnet interactive jupyter install
 ```
