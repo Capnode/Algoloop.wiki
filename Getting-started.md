@@ -14,11 +14,13 @@ This guide shows the initial steps to get started with Algoloop and covers insta
 7. Switch to the Fundamentals tab within the Makets tab.
 8. Select "R12" in the dropdown list to view rolling 12 months fundamental data.<br><br>
 ![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Fundamentals.png)
-9. Switch to the Strategies tab.
-10. Expand "QuantConnect (77)" in the Strategies tab and select the first strategy in the list.<br><br>
+9. Switch to the Strategies tab.<br><br>
 ![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Strategies.png)
+10. Expand "QuantConnect C# (453)" in the Strategies tab and select AddAlphaModelAlgorithm.<br><br>
+![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Strategies-select.png)
 11. Press the "Play" button to start strategy backtest.
-12. When "Completed strategy" is shown in the status bar, expand the selected strategy.
+12. When "Completed strategy" is shown in the status bar, expand the selected strategy.<br><br>
+![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Strategies-expand.png)
 13. Select the expanded item and switch to the Chart tab to view the backtest equity chart.<br><br>
 ![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Strategy.png)
 14. Switch to the Trades tab to view the backtest trades.<br><br>
