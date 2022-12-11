@@ -9,7 +9,7 @@ Install [Anaconda](https://repo.anaconda.com/archive/Anaconda3-2022.10-Windows-x
 Install following Python modules in a command window:
 ```sh
 pip uninstall -y numpy
-pip install -y numpy==1.21.5
+pip install numpy==1.21.5
 pip install quantconnect
 pip install clr-loader==0.1.6
 ```
