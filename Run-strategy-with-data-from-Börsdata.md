@@ -1,5 +1,6 @@
 This guide will show how to download market data and run a strategy based on both technical and fundamental analysis. In this example data is downloaded from the data provider [Börsdata](https://www.borsdata.se) who also provides the API-key for data access.
 
+1. Make sure Algoloop is installed on your computer. See instructions on the [Getting Started](https://github.com/Capnode/Algoloop/wiki/Getting-started) page.<br><br>
 1. On the Markets tab, press the "Add market" button and select the new item "Market".<br><br>
 ![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Markets-add.png)
 2. Switch to the Settings tab (within the Markets tab) and fill in the form as show below.<br><br>
