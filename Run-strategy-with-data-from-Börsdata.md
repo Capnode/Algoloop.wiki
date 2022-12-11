@@ -18,5 +18,16 @@ This guide will show how to download market data and run a strategy based on bot
 ![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Markets-rename-list-borsdata.png)
 10. Switch to the Strategies tab and press button "Add strategy".<br><br>
 ![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Strategies-add.png)
-11. Switch to the Strategies tab and press button "Add strategy".<br><br>
+11. Fill the "Configuration" tab with information about what strategy to use and other strategy data.<br><br>
 ![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Strategies-configuration-borsdata.png)
+12. Switch over to the "Symbol" tab and select the list "OMXS" and press button "Add symbol".<br><br>
+![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Strategies-symbols-borsdata.png)
+13. Switch over to the "Parameters" tab and set the parameters for the strategy. The parameter values are dependent upon the actual parameter itself and can be any of following values: "any", "use", "true", "false" or a number. It is also possible to examine a range of parameters with a comma separated list in the Range field, i.e: "100,150,200,250" or "0,any,use".<br><br>
+![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Strategies-parameters-borsdata.png)
+14. Run the strategy by pressing the "Run strategy" button. A message "Strategy completed" will appear on the status bar when the strategy has been executed.<br><br>
+15. Expand the strategy name and view the result of the strategy execution. Select tab "Chart" to see the equity curve of the strategy.<br><br>
+![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Strategies-chart-borsdata.png)
+16. Expand the strategy name and view the result of the strategy execution. Select tab "Chart" to see the equity curve of the strategy.<br><br>
+![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Strategies-chart-borsdata.png)
+16. Select tab "Orders" to see the history of orders. Scroll down to the bottom of the list to see if there are any new submitted orders.<br><br>
+![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Strategies-orders-borsdata.png)
