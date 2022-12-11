@@ -9,9 +9,14 @@ This guide will show how to download market data and run a strategy based on bot
 4. Data is now downloading and it will take an hour the first time.
 5. Download is finished when the message "Market Börsdata completed" appears in the status bar.<br><br>
 ![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Markets-download-borsdata-complete.png)
-9. On the Instruments tab (within the Makets tab), select line "EURUSD" and press button "Add to new symbol list".
-10. On the Markets tab, expand all sublevels of "Dukascopy"<br><br>
-![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Markets-add-list.png)
-11. On the Markets tab, in the list named "New list", select "EURUSD".
-12. Switch to the Chart tab (within the Markets tab) and select "Daily" in the dropdown list to find the chart.<br><br>
-![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Markets-chart.png)
+6. On the Instruments tab (within the Makets tab), Select Column Country="Sverige" and Marketplace="Large Cap","Mid Cap" and "Small Cap".
+![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Markets-columns-borsdata.png)
+7. On the Instruments tab (within the Makets tab), select all instruments with shortcut <Ctrl-A> and press button "Add to new symbol list".
+![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Markets-add-list-borsdata.png)
+8. On the Markets tab, expand all sublevels of "Börsdata, select "New list (411)"<br><br>
+9. On the Settings tab, replace the name "New list" with "OMXS".
+![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Markets-rename-list-borsdata.png)
+10. Switch to the Strategies tab and press button "Add strategy".<br><br>
+![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Strategies-add.png)
+11. Switch to the Strategies tab and press button "Add strategy".<br><br>
+![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Strategies-configuration-borsdata.png)
