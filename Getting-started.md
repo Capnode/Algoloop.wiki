@@ -16,7 +16,7 @@ This guide shows the initial steps to get started with Algoloop and covers insta
 ![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Fundamentals.png)
 9. Switch to the Strategies tab.<br><br>
 ![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Strategies.png)
-10. Expand "QuantConnect C# (453)" in the Strategies tab and select AddAlphaModelAlgorithm.<br><br>
+10. Expand "QuantConnect C# (453)" in the Strategies tab and select AccumulativeInsightPortfolioRegressionAlgorithm.<br><br>
 ![](https://github.com/Capnode/Algoloop/blob/master/Algoloop.Wpf/Doc/Strategies-select.png)
 11. Press the "Play" button to start strategy backtest.
 12. When "Completed strategy" is shown in the status bar, expand the selected strategy.<br><br>
