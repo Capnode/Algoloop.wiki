@@ -6,7 +6,7 @@ Install [Anaconda](https://repo.anaconda.com/archive/Anaconda3-2022.10-Windows-x
 - Select an installation folder (e.g. C:\ProgramData\anaconda3)
 - Check "Add Anaconda3 to my PATH environment variable"
 
-Install following Python modules in a command window:
+Open a ommand window and do following commands:
 ```sh
 pip uninstall -y numpy
 pip install numpy==1.21.5
