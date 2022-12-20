@@ -12,11 +12,7 @@ pip uninstall -y numpy
 pip install numpy==1.21.5
 pip install quantconnect
 pip install clr-loader==0.1.6
-```
-
-Install Jupyter support for C# kernel:
-```sh
 winget install Microsoft.DotNet.SDK.6
-dotnet tool install -g --version 1 Microsoft.dotnet-interactive
+dotnet tool install -g Microsoft.dotnet-interactive
 dotnet interactive jupyter install
 ```
