@@ -1,5 +1,7 @@
 To run strategies in Python and do research with Jupyter, a compatible Python package must be installed on your computer.
 
+Install Microsoft Visual C++ [Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe) for 64bit Windows.
+
 Install [Anaconda](https://repo.anaconda.com/archive/Anaconda3-2022.10-Windows-x86_64.exe) with Python 3.9.13
 
 - Make sure to do it for Just Me
